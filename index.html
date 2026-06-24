@@ -58,7 +58,7 @@
   <h2>The short version</h2>
   <div class="card">
     <ul>
-      <li>Your routines, steps, confirmations, and proofs are stored <strong>on your iPhone</strong> (and Apple Watch, if you use it).</li>
+      <li>Your routines, items, confirmations, and proofs are stored <strong>on your iPhone</strong> (and Apple Watch, if you use it).</li>
       <li>If you're signed into iCloud, that data <strong>syncs privately across your Apple devices through your own iCloud account</strong> — readable only by you. Clera has <strong>no account system of its own</strong> and <strong>no Clera servers</strong>; your data is never sent to us.</li>
       <li><strong>Full-resolution photos never leave the device that took them.</strong> Only a small, end-to-end-encrypted thumbnail syncs — and only if you turn on "Sync proof photos."</li>
       <li>We do <strong>not</strong> use third-party analytics, advertising, or tracking SDKs.</li>
@@ -68,7 +68,7 @@
 
   <h2>What Clera stores on your device</h2>
   <ul>
-    <li><strong>Routines and steps</strong> you create or use (e.g. "Front door", "Stove").</li>
+    <li><strong>Routines and items</strong> you create or use (e.g. "Front door", "Stove").</li>
     <li><strong>Confirmations and skips</strong> — the record that you checked an item, including the date and time.</li>
     <li><strong>Photo proofs</strong> — photos you capture are saved in the app's private storage on the device that took them. <strong>Full-resolution photos always stay on that device</strong> and are kept out of iCloud Backup. If you turn on <strong>Sync proof photos</strong>, Clera additionally creates a small thumbnail, encrypts it on your device, and syncs that thumbnail through your private iCloud so your proof shows on your other devices (see "Syncing across your devices" below).</li>
     <li><strong>Settings</strong> — preferences such as your reset time, reminder times, and appearance.</li>
@@ -79,7 +79,7 @@
   <h2>Syncing across your devices (iCloud)</h2>
   <p>When you're signed into iCloud, Clera syncs your data across your Apple devices using <strong>your own private iCloud database</strong> (Apple's CloudKit). This is not a Clera account and not a Clera server — it is your personal iCloud, accessible only to you. Clera has no ability to read it.</p>
   <ul>
-    <li><strong>What syncs:</strong> your routines, steps, confirmations and their timestamps, property addresses and their map coordinates, and — only if you enable it — encrypted proof thumbnails.</li>
+    <li><strong>What syncs:</strong> your routines, items, confirmations and their timestamps, property addresses and their map coordinates, and — only if you enable it — encrypted proof thumbnails.</li>
     <li><strong>What never syncs:</strong> full-resolution proof photos (they stay on the capturing device and are excluded from iCloud Backup), and your notification history (kept on each device).</li>
     <li><strong>Encryption:</strong> your synced data is encrypted in transit and at rest by Apple. If you enable <strong>Advanced Data Protection</strong> for iCloud, all of it is end-to-end encrypted so that not even Apple can read it. <strong>Proof thumbnails are end-to-end encrypted by Clera regardless</strong> — Clera encrypts each thumbnail on your device with a key held only in your iCloud Keychain, so only your own devices can view them.</li>
     <li><strong>Your control:</strong> turn off <strong>Sync proof photos</strong> in Profile to stop thumbnails syncing and remove the ones already synced. Turn off Clera in <strong>Settings → Apple ID → iCloud</strong> to stop all syncing. Your proof-retention setting also applies to synced thumbnails.</li>
@@ -96,7 +96,7 @@
   </ul>
 
   <h2>Diagnostics</h2>
-  <p>Clera writes basic, anonymous event names (for example, "step_verified") to the iPhone's local system log to help diagnose issues. These contain no personal information and are not transmitted off your device.</p>
+  <p>Clera writes basic, anonymous event names (for example, "item_verified") to the iPhone's local system log to help diagnose issues. These contain no personal information and are not transmitted off your device.</p>
 
   <h2>Data sharing</h2>
   <p>We do not sell, rent, or share your personal information with anyone. We have no third-party analytics, advertising, or tracking partners.</p>
