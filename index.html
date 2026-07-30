@@ -60,7 +60,7 @@
     <ul>
       <li>Your routines, items, confirmations, and proofs are stored <strong>on your iPhone</strong> (and Apple Watch, if you use it).</li>
       <li>If you're signed into iCloud, that data <strong>syncs privately across your Apple devices through your own iCloud account</strong> — readable only by you. Clera has <strong>no account system of its own</strong>, and the routines and proof you record are never sent to us. (If you choose to send feedback, that's the one thing you actively share with us — see below.)</li>
-      <li><strong>Full-resolution photos never leave the device that took them.</strong> Only a small thumbnail syncs — and only if you turn on "Sync proof photos."</li>
+      <li><strong>Your photos never leave the device that took them.</strong> Nothing is uploaded unless you ask: turning on &ldquo;Sync proof photos&rdquo; in Profile also syncs a small thumbnail through your private iCloud, so your proof shows on your other devices.</li>
       <li>We do <strong>not</strong> use third-party analytics, advertising, or tracking SDKs.</li>
       <li>Deleting the app removes its data from your device; you can remove the iCloud copy in <strong>Settings → Apple ID → iCloud</strong>.</li>
     </ul>
@@ -70,17 +70,17 @@
   <ul>
     <li><strong>Routines and items</strong> you create or use (e.g. "Front door", "Stove").</li>
     <li><strong>Confirmations and skips</strong> — the record that you checked an item, including the date and time.</li>
-    <li><strong>Photo proofs</strong> — photos you capture are saved in the app's private storage on the device that took them. <strong>Full-resolution photos always stay on that device</strong> and are kept out of iCloud Backup. If you turn on <strong>Sync proof photos</strong>, Clera additionally creates a small thumbnail and syncs it through your private iCloud so your proof shows on your other devices (see "Syncing across your devices" below).</li>
+    <li><strong>Photo proofs</strong> — photos you capture are saved in the app's private storage on the device that took them. <strong>They always stay on that device</strong> and are kept out of iCloud Backup. If you turn on <strong>Sync proof photos</strong>, Clera additionally creates a small thumbnail and syncs it through your private iCloud so your proof shows on your other devices (see "Syncing across your devices" below).</li>
     <li><strong>Settings</strong> — preferences such as your reset time, reminder times, and appearance.</li>
     <li><strong>Property addresses</strong> — if you use Departure Awareness, any address you enter is stored on your device and syncs through your private iCloud so the feature works on your other devices (see below for how it is geocoded).</li>
   </ul>
-  <p>Most of the above is stored locally using Apple's on-device frameworks and, when you're signed into iCloud, mirrored to your private iCloud (see below). Full-resolution proof photos are the exception — they are deliberately excluded from iCloud Backup and never sync.</p>
+  <p>Most of the above is stored locally using Apple's on-device frameworks and, when you're signed into iCloud, mirrored to your private iCloud (see below). Proof photos themselves are the exception — they are deliberately excluded from iCloud Backup and never sync.</p>
 
   <h2>Syncing across your devices (iCloud)</h2>
   <p>When you're signed into iCloud, Clera syncs your data across your Apple devices using <strong>your own private iCloud database</strong> (Apple's CloudKit). This is not a Clera account and not a Clera server — it is your personal iCloud, accessible only to you. Clera has no ability to read it.</p>
   <ul>
-    <li><strong>What syncs:</strong> your routines, items, confirmations and their timestamps, property addresses and their map coordinates, and — only if you enable it — small proof thumbnails.</li>
-    <li><strong>What never syncs:</strong> full-resolution proof photos (they stay on the capturing device and are excluded from iCloud Backup), and your notification history (kept on each device).</li>
+    <li><strong>What syncs:</strong> your routines, items, confirmations and their timestamps, property addresses and their map coordinates, and &mdash; only if you turn on &ldquo;Sync proof photos&rdquo; &mdash; small proof thumbnails.</li>
+    <li><strong>What never syncs:</strong> proof photos themselves (they stay on the capturing device and are excluded from iCloud Backup), and your notification history (kept on each device).</li>
     <li><strong>Encryption:</strong> your synced data — including proof thumbnails — is encrypted in transit and at rest by Apple. If you enable <strong>Advanced Data Protection</strong> for iCloud, all of it is end-to-end encrypted so that not even Apple can read it.</li>
     <li><strong>Your control:</strong> turn off <strong>Sync proof photos</strong> in Profile to stop thumbnails syncing and remove the ones already synced. Turn off Clera in <strong>Settings → Apple ID → iCloud</strong> to stop all syncing. Your proof-retention setting also applies to synced thumbnails.</li>
   </ul>
